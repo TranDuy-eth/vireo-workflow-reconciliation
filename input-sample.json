@@ -1,0 +1,88 @@
+{
+  "report_date": "2026-12-17",
+  "fx_usd": {
+    "USDC": 1.0,
+    "ETH": 2500.0,
+    "SOL": 150.0,
+    "STX": 1.2,
+    "sBTC": 90000.0
+  },
+  "records": [
+    {
+      "chain": "base",
+      "txHash": "0xaaa1000000000000000000000000000000000000000000000000000000000001",
+      "wallet": "wallet-base-01",
+      "status": "confirmed",
+      "asset": "USDC",
+      "asset_decimals": 6,
+      "value_raw": "125500000",
+      "gas_asset": "ETH",
+      "gas_decimals": 18,
+      "gas_used": "65000",
+      "gas_price_raw": "2000000000"
+    },
+    {
+      "chain": "base",
+      "txHash": "0xaaa1000000000000000000000000000000000000000000000000000000000001",
+      "wallet": "wallet-base-01",
+      "status": "confirmed",
+      "asset": "USDC",
+      "asset_decimals": 6,
+      "value_raw": "125500000",
+      "gas_asset": "ETH",
+      "gas_decimals": 18,
+      "gas_used": "65000",
+      "gas_price_raw": "2000000000"
+    },
+    {
+      "chain": "base",
+      "txHash": "0xaaa3000000000000000000000000000000000000000000000000000000000003",
+      "wallet": "wallet-base-01",
+      "status": "reverted",
+      "asset": "USDC",
+      "asset_decimals": 6,
+      "value_raw": "50000000",
+      "gas_asset": "ETH",
+      "gas_decimals": 18,
+      "gas_used": "120000",
+      "gas_price_raw": "2500000000"
+    },
+    {
+      "chain": "solana",
+      "txHash": "sol_sig_01",
+      "wallet": "wallet-sol-01",
+      "status": "confirmed",
+      "asset": "USDC",
+      "asset_decimals": 6,
+      "value_raw": "85250000",
+      "gas_asset": "SOL",
+      "gas_decimals": 9,
+      "fee_raw": "50000"
+    },
+    {
+      "chain": "stacks",
+      "txHash": "0xstx_01",
+      "wallet": "wallet-stx-01",
+      "status": "confirmed",
+      "asset": "sBTC",
+      "asset_decimals": 8,
+      "value_raw": "150000",
+      "gas_asset": "STX",
+      "gas_decimals": 6,
+      "fee_raw": "25000"
+    },
+    {
+      "chain": "base",
+      "txHash": "0xaaa2000000000000000000000000000000000000000000000000000000000002",
+      "wallet": "wallet-base-01",
+      "status": "confirmed",
+      "asset": "ETH",
+      "asset_decimals": 18,
+      "value_raw": "40000000000000000",
+      "gas_asset": "ETH",
+      "gas_decimals": 18,
+      "gas_used": "21000",
+      "gas_price_raw": "1000000000"
+    }
+  ]
+}
